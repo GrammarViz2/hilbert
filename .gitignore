@@ -45,3 +45,6 @@ AGENTS.md
 CLAUDE.local.md
 audit/
 audit-report.html
+
+# --- Personal GPS/heart-rate research data: kept locally, never committed ---
+/data/

@@ -4,8 +4,9 @@ Research code from the GrammarViz project: it maps multidimensional data
 (e.g. trajectories) onto a compact Hilbert curve to get a 1-D series, then
 looks for anomalies and periodic patterns in that series. The packages under
 `src/net/seninp/hilbert/` (`anomaly`, `lam`, `pau`, `period`, `tinker`) are
-individual experiments with their own `main` classes; `data/` holds their
-inputs and `RCode/` the plotting scripts.
+individual experiments with their own `main` classes; `RCode/` holds the
+plotting scripts. The experiments read personal GPS and heart-rate recordings
+from a local `data/` folder, which is not published.
 
 ## Dependencies
 
