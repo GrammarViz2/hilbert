@@ -18,7 +18,7 @@ import java.io.FileWriter;
 import java.io.IOException;
 import java.util.ArrayList;
 import javax.imageio.ImageIO;
-import org.jfree.chart.ChartUtilities;
+import org.jfree.chart.ChartUtils;
 import org.jfree.chart.JFreeChart;
 import org.jfree.chart.axis.NumberAxis;
 import org.jfree.chart.plot.XYPlot;
@@ -225,7 +225,7 @@ public class Bike3D_HRMShift {
     //
     XYLineAndShapeRenderer xyRenderer = new XYLineAndShapeRenderer(true, false);
     xyRenderer.setSeriesPaint(0, new Color(0, 0, 238));
-    xyRenderer.setBaseStroke(new BasicStroke(3));
+    xyRenderer.setDefaultStroke(new BasicStroke(3));
     // X - the time axis
     //
     NumberAxis timeAxis = new NumberAxis();
@@ -241,7 +241,7 @@ public class Bike3D_HRMShift {
     // finally, create the chart
     JFreeChart chart = new JFreeChart("Hilbert curve for " + OUT_PREFIX,
         JFreeChart.DEFAULT_TITLE_FONT, timeseriesPlot, false);
-    ChartUtilities.saveChartAsPNG(new File(OUT_PREFIX + "_hilbert_curve.png"), chart, 1280, 250);
+    ChartUtils.saveChartAsPNG(new File(OUT_PREFIX + "_hilbert_curve.png"), chart, 1280, 250);
 
     BufferedWriter bw = new BufferedWriter(new FileWriter(new File(OUT_PREFIX
         + "_hilbert_curve.csv")));
