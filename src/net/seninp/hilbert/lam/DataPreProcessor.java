@@ -13,7 +13,8 @@ public class DataPreProcessor {
   private static final String IN_DATA_FOLDER = "data/lam/raw";
   private static final String OUT_FOLDER = "data/lam/processed";
   private static final String STYLE_FILENAME = "seninp.style";
-  private static final String GPSBABEL_BINARY = "/Users/psenin/bin/GPSBabelFE.app/Contents/MacOS//gpsbabel";
+  // gpsbabel on the PATH by default; override with -Dgpsbabel=/path/to/gpsbabel
+  private static final String GPSBABEL_BINARY = System.getProperty("gpsbabel", "gpsbabel");
 
   public static void main(String[] args) throws InterruptedException {
 
